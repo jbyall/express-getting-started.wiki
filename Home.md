@@ -8,7 +8,9 @@ Note: Use for reference only. See setup process below
 + Express > Web development framework that handles things like routing, view rendering, etc
     + Install: `npm install express --save`
     + Version Used: ^4.16.2
-+ Handlebars
++ Handlebars > View template engine
+    + Install: `npm install express-handlebars --save`
+    + Note: View engine set in middleware (see Core Files app.js)
 + Gulp > Task manager, runs scripts for us automatically
     + Install globally: `npm install -g gulp`
     + Install dev dept: `npm install gulp --save-dev` (will see in packages.json devDependencies, only used locally)
