@@ -1,15 +1,24 @@
 ## Package Summary & Installation
 Note: Use for reference only. See setup process below
-+ Node.js
-    + Summary: Server-side runtime environment (cross-platform), uses server-side javascript
++ Node.js > Server-side runtime environment (cross-platform), uses server-side javascript
     + Install: Get installer at nodejs.org
     + Version Used: 8.9.3
-+ Express
-    + Summary: Web development framework that handles things like routing, view rendering, etc
++ Express > Web development framework that handles things like routing, view rendering, etc
+    + Install: `npm install express --save`
     + Version Used: ^4.16.2
 + Handlebars
-+ Gulp
++ Gulp > Task manager, runs scripts for us automatically
+    + Install globally: `npm install -g gulp`
+    + Install dev dept: `npm install gulp --save-dev (will see in packages.json devDependencies, only used locally)
+    + Used for in this project:
+        + Running JSHint & JSCS scripts
 + Bower
+    + Package manager for front-end (web) packages
++ JSHint & JSCS 
+    + JSHint > Enforces coding conventions and detects errors, .jshintrc file
+    + JSCS > Enforces code styling, .jscsrc file
+    + [Reference link for JSHint and JSCS](https://github.com/jonathanfmills/CodingStandards)
+    + Code editor may have plugins
 
 ## Setup Process
 1. Check for node.js and install if needed
