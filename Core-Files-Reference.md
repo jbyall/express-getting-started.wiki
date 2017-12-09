@@ -2,6 +2,7 @@
 ```
 ```
 ## gulpfile.js
+*NOTE - Will need optional dependencies installed (see Gulp summary in wiki home page)
 ```
 var gulp = require('gulp);
 var jshint = require('gulp-jshint');
