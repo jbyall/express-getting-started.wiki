@@ -1,3 +1,5 @@
+# Link to pluralsight course:
+https://app.pluralsight.com/library/courses/nodejs-express-web-applications/table-of-contents
 ## Package Summary & Installation
 Note: Use for reference only. See setup process below
 + Node.js > Server-side runtime environment (cross-platform), uses server-side javascript
