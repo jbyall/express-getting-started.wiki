@@ -11,10 +11,11 @@ Note: Use for reference only. See setup process below
 + Handlebars
 + Gulp > Task manager, runs scripts for us automatically
     + Install globally: `npm install -g gulp`
-    + Install dev dept: `npm install gulp --save-dev (will see in packages.json devDependencies, only used locally)
+    + Install dev dept: `npm install gulp --save-dev` (will see in packages.json devDependencies, only used locally)
     + Install optional: `npm install --save-dev gulp-jshint gulp-jscs jshint-stylish`
     + Used for in this project:
         + Running JSHint & JSCS scripts
+        + Used with bower and wiredep to install js and css dependencies into html
 + Bower
     + Package manager for front-end (web) packages
 + JSHint & JSCS 
